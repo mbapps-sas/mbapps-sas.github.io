@@ -4,7 +4,8 @@
   <!--
     SITIO WEB CORPORATIVO — MB Apps S.A.S. (https://mbapps.app)
     Repositorio: mbapps-sas/mbapps-sas.github.io  |  Archivo: index.html
-    VERSION: 2.7  |  ACTUALIZADO: 2026-11-13 8:05 (hora Colombia)
+    VERSION: 2.8  |  ACTUALIZADO: 2026-12-13 15:10 (hora Colombia)
+    Cambios v2.8: Politica de Privacidad (ES/EN/PT): la seccion 4 pasa a llamarse "Circulo Familiar, ubicacion compartida y alertas SOS" y explica la ubicacion compartida del Circulo Familiar (opcional, apagada por defecto, autorizacion aparte, se envia tambien con la app cerrada, notificacion fija en Android, solo la ultima ubicacion, la ven solo los miembros del circulo, se borra al apagar, al salir del circulo o al eliminar la cuenta); seccion 1 agrega la ubicacion compartida; seccion 2 su finalidad; seccion 6 agrega Google Maps (mapa); seccion 7 aclara que no hay historial; seccion 8 agrega como dejar de compartir. La fecha pasa al 13 de diciembre de 2026. Motivo: declaracion de servicio en primer plano y ubicacion de Google Play, etiquetas de Apple.
     Cambios v2.7: Politica de Privacidad (ES/EN/PT): seccion 2 y 3 ya no dicen que vincular Google Calendar es opcional; explican que la app lo pide para crear los recordatorios de salud, que solo ocurre con autorizacion del usuario en Google y que puede revocarse. Motivo: coincidir con la app (Calendar es obligatorio en el flujo de registro).
     Cambios v2.6: Politica de Privacidad (ES/EN/PT): la seccion 5 "Uso de inteligencia artificial" ahora nombra al proveedor (Anthropic PBC,
     modelos Claude), dice que recibe los mensajes y la informacion de salud, imagenes o archivos que el usuario pide analizar, que al usar
@@ -320,7 +321,7 @@
 
         <!-- ESPAÑOL -->
         <div data-lang="es">
-          <p class="policy-date">Última actualización: 13 de noviembre de 2026</p>
+          <p class="policy-date">Última actualización: 13 de diciembre de 2026</p>
           <p>MB Apps S.A.S. ("nosotros") es la empresa responsable de la aplicación MB Health Organizer ("la app"). Esta política explica qué información recopilamos, para qué la usamos y cómo puedes controlarla.</p>
 
           <h4>1. Información que recopilamos</h4>
@@ -334,13 +335,14 @@
             <li>Información de tu suscripción: tu plan y el estado de tu compra. Los pagos los procesan Apple o Google Play y RevenueCat; nosotros no vemos los datos de tu tarjeta.</li>
             <li>Datos técnicos: informes de errores de la app (Firebase Crashlytics) y una ubicación aproximada, deducida de tu dirección IP, que no es tu ubicación exacta.</li>
             <li>Identificador de notificaciones: un código técnico de tu teléfono que usamos para enviarte notificaciones (alertas de tu Círculo Familiar, recordatorios y avisos sobre tu prueba gratuita o tu suscripción).</li>
+            <li>Ubicación compartida del Círculo Familiar (solo si tú la activas): tu ubicación aproximada, su precisión y la hora de la última actualización, que la app envía mientras esté encendido el interruptor "Compartir mi ubicación", también con la app cerrada. Es distinta de la ubicación que se envía una sola vez en una alerta SOS (ver sección 4).</li>
             <li>Historial de consultas de tu cuenta: una copia de lo que viste en tus últimas 10 consultas del estado de tu cuenta (por ejemplo, tu plan y tu uso de consultas con Lia).</li>
             <li>Voz: cuando dictas un mensaje, la transcripción la hace el servicio de reconocimiento de voz de tu teléfono (Apple o Google, según tu dispositivo); MB Apps no recibe ni guarda tu audio, solo el texto que aparece en el chat. Si tu plan incluye la voz de Lia, el texto de su respuesta se envía a Google Text-to-Speech para generar el audio; ese audio se guarda en tu cuenta y se elimina cuando eliminas tu cuenta.</li>
             <li>El permiso de acceso a tu Google Calendar, que la app te pide para crear tus recordatorios de salud (ver sección 3).</li>
           </ul>
 
           <h4>2. Para qué usamos la información</h4>
-          <p>Usamos tu información únicamente para hacer funcionar la app: guardar y organizar tus registros, responder tus consultas con el asistente, crear tus recordatorios, enviarte notificaciones, gestionar tu suscripción y, si usas Círculo Familiar, avisar a tu círculo. Los datos se almacenan de forma segura en Firebase (Google Cloud). También usamos los datos de uso para entender cómo se utiliza la app y mejorarla, mediante Google Analytics para Firebase. Los datos de visita de este sitio web se usan solo para saber cuántas personas llegan al sitio y cuántas pulsan los botones de descarga, y así mejorar la página.</p>
+          <p>Usamos tu información únicamente para hacer funcionar la app: guardar y organizar tus registros, responder tus consultas con el asistente, crear tus recordatorios, enviarte notificaciones, gestionar tu suscripción y, si usas Círculo Familiar, avisar a tu círculo. Los datos se almacenan de forma segura en Firebase (Google Cloud). También usamos los datos de uso para entender cómo se utiliza la app y mejorarla, mediante Google Analytics para Firebase. Los datos de visita de este sitio web se usan solo para saber cuántas personas llegan al sitio y cuántas pulsan los botones de descarga, y así mejorar la página. Si activas "Compartir mi ubicación", usamos tu ubicación únicamente para que los miembros de tu Círculo Familiar vean dónde estás.</p>
 
           <h4>3. Google Calendar (datos de usuario de Google)</h4>
           <p>Para crear tus recordatorios de salud, la app te pide vincular tu Google Calendar; solo ocurre cuando tú lo autorizas en la pantalla de Google, y puedes revocarlo cuando quieras. La app solicita únicamente el permiso <strong>https://www.googleapis.com/auth/calendar.events</strong> y lo usa solo para:</p>
@@ -351,22 +353,24 @@
           <p>La app no lista ni lee los demás eventos de tu calendario y no accede a otros calendarios. Para poder crear y eliminar esos eventos, guardamos de forma segura en nuestros servidores el permiso de acceso (token) que Google nos entrega. No compartimos, vendemos ni transferimos los datos de Google a terceros, no los usamos para publicidad ni para entrenar modelos de inteligencia artificial, y las personas de nuestro equipo no los leen, salvo con tu consentimiento, por razones de seguridad o por obligación legal.</p>
           <p>El uso y la transferencia a cualquier otra app de la información recibida de las API de Google se ceñirá a la <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Política de Datos de Usuario de los Servicios de API de Google</a>, incluidos los requisitos de Uso Limitado.</p>
 
-          <h4>4. Círculo Familiar y alertas SOS</h4>
+          <h4>4. Círculo Familiar, ubicación compartida y alertas SOS</h4>
           <p>El Círculo Familiar es opcional. Los miembros de un mismo círculo ven entre sí tu nombre y tu foto de perfil. Si envías una alerta SOS, los miembros de tu círculo reciben tu nombre, tu ubicación en ese momento (con un enlace a Google Maps), tus medicinas y tus contactos de emergencia registrados en la app. Solo los miembros de tu círculo ven esta información; no se comparte con nadie más. Puedes salir de tu círculo cuando quieras, y si eliminas tu cuenta sales de él automáticamente.</p>
+          <p><strong>Ubicación compartida.</strong> Es opcional y viene apagada. Solo empieza si tú enciendes el interruptor "Compartir mi ubicación" y aceptas una autorización aparte. Mientras esté encendido, la app envía tu ubicación aproximada, su precisión y la hora de la última actualización a nuestros servidores, también cuando la app está cerrada o en segundo plano. Para eso la app usa el servicio de ubicación de tu teléfono; en Android muestra una notificación fija mientras comparte y en iPhone puedes ver el indicador de ubicación del sistema. Solo los miembros de tu Círculo Familiar ven tu última ubicación y su hora. Guardamos únicamente tu última ubicación: no guardamos historial de recorridos. No la vendemos ni la usamos para publicidad. Al apagar el interruptor se detiene el envío y se borra la ubicación guardada; también se borra si sales del círculo o eliminas tu cuenta. Puedes retirar tu consentimiento en cualquier momento apagando el interruptor o quitando el permiso de ubicación en los ajustes de tu teléfono.</p>
 
           <h4>5. Uso de inteligencia artificial</h4>
           <p>El asistente Lia funciona con modelos de inteligencia artificial de un proveedor externo: Anthropic PBC (modelos Claude). Cuando usas el asistente, le enviamos los mensajes que escribes y la información de salud, imágenes o archivos que le pidas analizar, solo para generar la respuesta. Al usar el asistente autorizas ese envío. Anthropic no usa estos datos para entrenar sus modelos y nosotros tampoco. Las respuestas del asistente son orientativas y no reemplazan la consulta con un profesional de la salud.</p>
 
           <h4>6. Con quién compartimos la información</h4>
-          <p>No vendemos tu información. Solo la compartimos con los proveedores que necesitamos para operar la app: la infraestructura de Firebase y Google Cloud (almacenamiento, autenticación, notificaciones e informes de errores con Firebase Crashlytics), la herramienta de medición de uso Google Analytics para Firebase, el servicio Google Text-to-Speech (voz de Lia), los servicios que procesan las suscripciones (Apple, Google Play y RevenueCat) y Anthropic PBC, el proveedor de inteligencia artificial que genera las respuestas del asistente (ver sección 5).</p>
+          <p>No vendemos tu información. Solo la compartimos con los proveedores que necesitamos para operar la app: la infraestructura de Firebase y Google Cloud (almacenamiento, autenticación, notificaciones e informes de errores con Firebase Crashlytics), la herramienta de medición de uso Google Analytics para Firebase, el servicio Google Text-to-Speech (voz de Lia), Google Maps (el mapa del Círculo Familiar), los servicios que procesan las suscripciones (Apple, Google Play y RevenueCat) y Anthropic PBC, el proveedor de inteligencia artificial que genera las respuestas del asistente (ver sección 5).</p>
 
           <h4>7. Seguridad y conservación</h4>
-          <p>Protegemos los datos con autenticación de cuenta, reglas de acceso y conexiones cifradas. Conservamos tu información mientras tu cuenta esté activa. Cuando eliminas tu cuenta borramos tus datos personales (ver sección 8). Conservamos durante 14 meses un resumen mínimo, sin datos de salud, con tu correo, nombre, fechas de creación y eliminación de la cuenta, el motivo que indicaste y la plataforma, para estadísticas internas y control. Los datos de uso de Google Analytics no se borran al eliminar la cuenta; se eliminan automáticamente a los 14 meses.</p>
+          <p>Protegemos los datos con autenticación de cuenta, reglas de acceso y conexiones cifradas. Conservamos tu información mientras tu cuenta esté activa. Cuando eliminas tu cuenta borramos tus datos personales (ver sección 8). Conservamos durante 14 meses un resumen mínimo, sin datos de salud, con tu correo, nombre, fechas de creación y eliminación de la cuenta, el motivo que indicaste y la plataforma, para estadísticas internas y control. Los datos de uso de Google Analytics no se borran al eliminar la cuenta; se eliminan automáticamente a los 14 meses. La ubicación compartida del Círculo Familiar no se conserva como historial: solo se guarda la última y se borra como se explica en la sección 4.</p>
 
           <h4>8. Tus derechos: acceso, eliminación y revocación</h4>
           <ul>
             <li>Puedes consultar y exportar tus datos desde la app.</li>
             <li>Puedes eliminar tu cuenta desde la app (Configurar → Mi Cuenta → Eliminar Cuenta) o, si no puedes entrar, pidiéndolo a <a href="mailto:ceo@mbapps.app">ceo@mbapps.app</a>; las instrucciones están en <a href="https://mbapps.app/eliminar-cuenta.html">mbapps.app/eliminar-cuenta.html</a>. Al hacerlo se eliminan tus datos personales almacenados. Eliminar la cuenta no cancela tu suscripción: cancélala desde App Store o Google Play.</li>
+            <li>Puedes dejar de compartir tu ubicación en cualquier momento desde Mi Círculo Familiar, apagando el interruptor "Compartir mi ubicación".</li>
             <li>Puedes revocar en cualquier momento el acceso de la app a tu Google Calendar desde <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
           </ul>
 
@@ -389,7 +393,7 @@
 
         <!-- ENGLISH -->
         <div data-lang="en">
-          <p class="policy-date">Last updated: November 13, 2026</p>
+          <p class="policy-date">Last updated: December 13, 2026</p>
           <p>MB Apps S.A.S. ("we") is the company responsible for the MB Health Organizer application ("the app"). This policy explains what information we collect, what we use it for, and how you can control it.</p>
 
           <h4>1. Information we collect</h4>
@@ -403,13 +407,14 @@
             <li>Subscription information: your plan and the status of your purchase. Payments are processed by Apple or Google Play and RevenueCat; we do not see your card details.</li>
             <li>Technical data: app error reports (Firebase Crashlytics) and an approximate location, inferred from your IP address, which is not your exact location.</li>
             <li>Notification identifier: a technical code of your phone that we use to send you notifications (alerts from your Family Circle, reminders, and notices about your free trial or your subscription).</li>
+            <li>Shared Family Circle location (only if you turn it on): your approximate location, its accuracy and the time of the last update, which the app sends while the "Share my location" switch is on, also when the app is closed. It is different from the location sent once in an SOS alert (see section 4).</li>
             <li>Account query history: a copy of what you saw in your last 10 account status queries (for example, your plan and your usage of queries with Lia).</li>
             <li>Voice: when you dictate a message, the transcription is done by your phone's speech recognition service (Apple or Google, depending on your device); MB Apps does not receive or store your audio, only the text that appears in the chat. If your plan includes Lia's voice, the text of her answer is sent to Google Text-to-Speech to generate the audio; that audio is stored in your account and is deleted when you delete your account.</li>
             <li>The access permission to your Google Calendar, which the app asks you for in order to create your health reminders (see section 3).</li>
           </ul>
 
           <h4>2. How we use the information</h4>
-          <p>We use your information only to make the app work: to store and organize your records, answer your questions through the assistant, create your reminders, send you notifications, manage your subscription and, if you use Family Circle, alert your circle. Data is securely stored in Firebase (Google Cloud). We also use usage data to understand how the app is used and to improve it, through Google Analytics for Firebase. Visit data for this website is used only to know how many people reach the site and how many tap the download buttons, so we can improve the page.</p>
+          <p>We use your information only to make the app work: to store and organize your records, answer your questions through the assistant, create your reminders, send you notifications, manage your subscription and, if you use Family Circle, alert your circle. Data is securely stored in Firebase (Google Cloud). We also use usage data to understand how the app is used and to improve it, through Google Analytics for Firebase. Visit data for this website is used only to know how many people reach the site and how many tap the download buttons, so we can improve the page. If you turn on "Share my location", we use your location only so that the members of your Family Circle can see where you are.</p>
 
           <h4>3. Google Calendar (Google user data)</h4>
           <p>To create your health reminders, the app asks you to link your Google Calendar; this only happens when you authorize it on Google's screen, and you can revoke it at any time. The app requests only the <strong>https://www.googleapis.com/auth/calendar.events</strong> permission and uses it only to:</p>
@@ -420,22 +425,24 @@
           <p>The app does not list or read the rest of the events in your calendar and does not access other calendars. To be able to create and delete those events, we securely store on our servers the access token that Google provides to us. We do not share, sell or transfer Google data to third parties, we do not use it for advertising or to train artificial intelligence models, and our team members do not read it, except with your consent, for security reasons or when required by law.</p>
           <p>The use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
-          <h4>4. Family Circle and SOS alerts</h4>
+          <h4>4. Family Circle, shared location and SOS alerts</h4>
           <p>Family Circle is optional. Members of the same circle can see each other's name and profile photo. If you send an SOS alert, the members of your circle receive your name, your location at that moment (with a Google Maps link), your medications and your emergency contacts registered in the app. Only the members of your circle see this information; it is not shared with anyone else. You can leave your circle at any time, and if you delete your account you are removed from it automatically.</p>
+          <p><strong>Shared location.</strong> This is optional and comes turned off. It only starts if you turn on the "Share my location" switch and accept a separate authorization. While it is on, the app sends your approximate location, its accuracy and the time of the last update to our servers, also when the app is closed or in the background. For this the app uses your phone's location service; on Android it shows a persistent notification while it shares, and on iPhone you can see the system location indicator. Only the members of your Family Circle see your last location and its time. We store only your last location: we do not keep a history of your movements. We do not sell it or use it for advertising. When you turn the switch off, sending stops and the stored location is deleted; it is also deleted if you leave the circle or delete your account. You can withdraw your consent at any time by turning the switch off or removing the location permission in your phone's settings.</p>
 
           <h4>5. Use of artificial intelligence</h4>
           <p>The Lia assistant runs on artificial intelligence models from a third-party provider: Anthropic PBC (Claude models). When you use the assistant, we send it the messages you write and the health information, images or files you ask it to analyze, only to generate the answer. By using the assistant you authorize that sending. Anthropic does not use this data to train its models and neither do we. The assistant's answers are for guidance only and do not replace consulting a health professional.</p>
 
           <h4>6. Who we share information with</h4>
-          <p>We do not sell your information. We only share it with the providers we need to operate the app: Firebase and Google Cloud infrastructure (storage, authentication, notifications and error reports with Firebase Crashlytics), the usage measurement tool Google Analytics for Firebase, the Google Text-to-Speech service (Lia's voice), the services that process subscriptions (Apple, Google Play and RevenueCat), and Anthropic PBC, the artificial intelligence provider that generates the assistant's answers (see section 5).</p>
+          <p>We do not sell your information. We only share it with the providers we need to operate the app: Firebase and Google Cloud infrastructure (storage, authentication, notifications and error reports with Firebase Crashlytics), the usage measurement tool Google Analytics for Firebase, the Google Text-to-Speech service (Lia's voice), Google Maps (the Family Circle map), the services that process subscriptions (Apple, Google Play and RevenueCat), and Anthropic PBC, the artificial intelligence provider that generates the assistant's answers (see section 5).</p>
 
           <h4>7. Security and retention</h4>
-          <p>We protect data with account authentication, access rules and encrypted connections. We keep your information while your account is active. When you delete your account we delete your personal data (see section 8). We keep for 14 months a minimal summary, with no health data, containing your email, name, account creation and deletion dates, the reason you gave and the platform, for internal statistics and control. Usage data in Google Analytics is not deleted when you delete your account; it is automatically deleted after 14 months.</p>
+          <p>We protect data with account authentication, access rules and encrypted connections. We keep your information while your account is active. When you delete your account we delete your personal data (see section 8). We keep for 14 months a minimal summary, with no health data, containing your email, name, account creation and deletion dates, the reason you gave and the platform, for internal statistics and control. Usage data in Google Analytics is not deleted when you delete your account; it is automatically deleted after 14 months. The shared Family Circle location is not kept as a history: only the last one is stored, and it is deleted as explained in section 4.</p>
 
           <h4>8. Your rights: access, deletion and revocation</h4>
           <ul>
             <li>You can view and export your data from the app.</li>
             <li>You can delete your account from the app (Configure → My Account → Delete Account) or, if you cannot sign in, by asking at <a href="mailto:ceo@mbapps.app">ceo@mbapps.app</a>; the instructions are at <a href="https://mbapps.app/eliminar-cuenta.html">mbapps.app/eliminar-cuenta.html</a>. Doing so deletes your stored personal data. Deleting your account does not cancel your subscription: cancel it from the App Store or Google Play.</li>
+            <li>You can stop sharing your location at any time from My Family Circle by turning off the "Share my location" switch.</li>
             <li>You can revoke the app's access to your Google Calendar at any time at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
           </ul>
 
@@ -458,7 +465,7 @@
 
         <!-- PORTUGUÊS -->
         <div data-lang="pt">
-          <p class="policy-date">Última atualização: 13 de novembro de 2026</p>
+          <p class="policy-date">Última atualização: 13 de dezembro de 2026</p>
           <p>A MB Apps S.A.S. ("nós") é a empresa responsável pelo aplicativo MB Health Organizer ("o app"). Esta política explica quais informações coletamos, para que as usamos e como você pode controlá-las.</p>
 
           <h4>1. Informações que coletamos</h4>
@@ -472,13 +479,14 @@
             <li>Informações da sua assinatura: seu plano e o status da sua compra. Os pagamentos são processados pela Apple ou Google Play e pela RevenueCat; nós não vemos os dados do seu cartão.</li>
             <li>Dados técnicos: relatórios de erros do app (Firebase Crashlytics) e uma localização aproximada, deduzida do seu endereço IP, que não é a sua localização exata.</li>
             <li>Identificador de notificações: um código técnico do seu telefone que usamos para enviar notificações (alertas do seu Círculo Familiar, lembretes e avisos sobre o seu período de teste gratuito ou a sua assinatura).</li>
+            <li>Localização compartilhada do Círculo Familiar (somente se você ativar): a sua localização aproximada, a precisão e o horário da última atualização, que o app envia enquanto o interruptor "Compartilhar minha localização" estiver ligado, inclusive com o app fechado. É diferente da localização enviada uma única vez em um alerta SOS (veja a seção 4).</li>
             <li>Histórico de consultas da sua conta: uma cópia do que você viu nas suas últimas 10 consultas do status da sua conta (por exemplo, o seu plano e o seu uso de consultas com a Lia).</li>
             <li>Voz: quando você dita uma mensagem, a transcrição é feita pelo serviço de reconhecimento de voz do seu telefone (Apple ou Google, conforme o seu dispositivo); a MB Apps não recebe nem guarda o seu áudio, apenas o texto que aparece no chat. Se o seu plano inclui a voz da Lia, o texto da resposta dela é enviado ao Google Text-to-Speech para gerar o áudio; esse áudio fica guardado na sua conta e é excluído quando você exclui a conta.</li>
             <li>A permissão de acesso ao seu Google Agenda, que o app pede para criar seus lembretes de saúde (veja a seção 3).</li>
           </ul>
 
           <h4>2. Para que usamos as informações</h4>
-          <p>Usamos suas informações apenas para fazer o app funcionar: guardar e organizar seus registros, responder suas perguntas com o assistente, criar seus lembretes, enviar notificações, gerenciar sua assinatura e, se você usa o Círculo Familiar, avisar o seu círculo. Os dados são armazenados com segurança no Firebase (Google Cloud). Também usamos os dados de uso para entender como o app é utilizado e melhorá-lo, por meio do Google Analytics para Firebase. Os dados de visita deste site são usados apenas para saber quantas pessoas chegam ao site e quantas tocam nos botões de download, e assim melhorar a página.</p>
+          <p>Usamos suas informações apenas para fazer o app funcionar: guardar e organizar seus registros, responder suas perguntas com o assistente, criar seus lembretes, enviar notificações, gerenciar sua assinatura e, se você usa o Círculo Familiar, avisar o seu círculo. Os dados são armazenados com segurança no Firebase (Google Cloud). Também usamos os dados de uso para entender como o app é utilizado e melhorá-lo, por meio do Google Analytics para Firebase. Os dados de visita deste site são usados apenas para saber quantas pessoas chegam ao site e quantas tocam nos botões de download, e assim melhorar a página. Se você ativar "Compartilhar minha localização", usamos a sua localização somente para que os membros do seu Círculo Familiar vejam onde você está.</p>
 
           <h4>3. Google Agenda (dados de usuário do Google)</h4>
           <p>Para criar seus lembretes de saúde, o app pede que você vincule o seu Google Agenda; isso só acontece quando você autoriza na tela do Google, e você pode revogar quando quiser. O app solicita apenas a permissão <strong>https://www.googleapis.com/auth/calendar.events</strong> e a usa somente para:</p>
@@ -489,22 +497,24 @@
           <p>O app não lista nem lê os demais eventos da sua agenda e não acessa outras agendas. Para poder criar e excluir esses eventos, guardamos com segurança em nossos servidores a permissão de acesso (token) que o Google nos fornece. Não compartilhamos, vendemos nem transferimos os dados do Google a terceiros, não os usamos para publicidade nem para treinar modelos de inteligência artificial, e as pessoas da nossa equipe não os leem, exceto com o seu consentimento, por motivos de segurança ou por obrigação legal.</p>
           <p>O uso e a transferência para qualquer outro app das informações recebidas das APIs do Google seguirão a <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
 
-          <h4>4. Círculo Familiar e alertas SOS</h4>
+          <h4>4. Círculo Familiar, localização compartilhada e alertas SOS</h4>
           <p>O Círculo Familiar é opcional. Os membros de um mesmo círculo veem entre si o seu nome e a sua foto de perfil. Se você enviar um alerta SOS, os membros do seu círculo recebem o seu nome, a sua localização naquele momento (com um link do Google Maps), os seus medicamentos e os seus contatos de emergência registrados no app. Somente os membros do seu círculo veem essas informações; elas não são compartilhadas com mais ninguém. Você pode sair do seu círculo quando quiser e, se excluir a sua conta, você sai dele automaticamente.</p>
+          <p><strong>Localização compartilhada.</strong> É opcional e vem desligada. Só começa se você ligar o interruptor "Compartilhar minha localização" e aceitar uma autorização à parte. Enquanto estiver ligado, o app envia a sua localização aproximada, a precisão e o horário da última atualização aos nossos servidores, inclusive quando o app está fechado ou em segundo plano. Para isso o app usa o serviço de localização do seu telefone; no Android, enquanto compartilha, ele mostra uma notificação fixa e, no iPhone, você vê o indicador de localização do sistema. Somente os membros do seu Círculo Familiar veem a sua última localização e o horário. Guardamos apenas a sua última localização: não guardamos histórico de deslocamentos. Não a vendemos nem a usamos para publicidade. Ao desligar o interruptor, o envio é interrompido e a localização guardada é apagada; ela também é apagada se você sair do círculo ou excluir a sua conta. Você pode retirar o seu consentimento a qualquer momento desligando o interruptor ou removendo a permissão de localização nas configurações do seu telefone.</p>
 
           <h4>5. Uso de inteligência artificial</h4>
           <p>A assistente Lia funciona com modelos de inteligência artificial de um provedor externo: a Anthropic PBC (modelos Claude). Quando você usa a assistente, enviamos a ela as mensagens que você escreve e as informações de saúde, imagens ou arquivos que você pedir para analisar, somente para gerar a resposta. Ao usar a assistente, você autoriza esse envio. A Anthropic não usa esses dados para treinar seus modelos e nós também não. As respostas da assistente são orientativas e não substituem a consulta com um profissional de saúde.</p>
 
           <h4>6. Com quem compartilhamos as informações</h4>
-          <p>Não vendemos suas informações. Só as compartilhamos com os provedores de que precisamos para operar o app: a infraestrutura do Firebase e do Google Cloud (armazenamento, autenticação, notificações e relatórios de erros com o Firebase Crashlytics), a ferramenta de medição de uso Google Analytics para Firebase, o serviço Google Text-to-Speech (voz da Lia), os serviços que processam as assinaturas (Apple, Google Play e RevenueCat) e a Anthropic PBC, o provedor de inteligência artificial que gera as respostas do assistente (veja a seção 5).</p>
+          <p>Não vendemos suas informações. Só as compartilhamos com os provedores de que precisamos para operar o app: a infraestrutura do Firebase e do Google Cloud (armazenamento, autenticação, notificações e relatórios de erros com o Firebase Crashlytics), a ferramenta de medição de uso Google Analytics para Firebase, o serviço Google Text-to-Speech (voz da Lia), o Google Maps (o mapa do Círculo Familiar), os serviços que processam as assinaturas (Apple, Google Play e RevenueCat) e a Anthropic PBC, o provedor de inteligência artificial que gera as respostas do assistente (veja a seção 5).</p>
 
           <h4>7. Segurança e retenção</h4>
-          <p>Protegemos os dados com autenticação de conta, regras de acesso e conexões criptografadas. Mantemos suas informações enquanto sua conta estiver ativa. Quando você exclui sua conta, apagamos seus dados pessoais (veja a seção 8). Mantemos por 14 meses um resumo mínimo, sem dados de saúde, com seu e-mail, nome, datas de criação e exclusão da conta, o motivo informado e a plataforma, para estatísticas internas e controle. Os dados de uso do Google Analytics não são apagados ao excluir a conta; são excluídos automaticamente após 14 meses.</p>
+          <p>Protegemos os dados com autenticação de conta, regras de acesso e conexões criptografadas. Mantemos suas informações enquanto sua conta estiver ativa. Quando você exclui sua conta, apagamos seus dados pessoais (veja a seção 8). Mantemos por 14 meses um resumo mínimo, sem dados de saúde, com seu e-mail, nome, datas de criação e exclusão da conta, o motivo informado e a plataforma, para estatísticas internas e controle. Os dados de uso do Google Analytics não são apagados ao excluir a conta; são excluídos automaticamente após 14 meses. A localização compartilhada do Círculo Familiar não é mantida como histórico: só a última é guardada e ela é apagada como explicado na seção 4.</p>
 
           <h4>8. Seus direitos: acesso, exclusão e revogação</h4>
           <ul>
             <li>Você pode consultar e exportar seus dados pelo app.</li>
             <li>Você pode excluir sua conta pelo app (Configurar → Minha Conta → Excluir Conta) ou, se não conseguir entrar, solicitando a <a href="mailto:ceo@mbapps.app">ceo@mbapps.app</a>; as instruções estão em <a href="https://mbapps.app/eliminar-cuenta.html">mbapps.app/eliminar-cuenta.html</a>. Ao fazer isso, seus dados pessoais armazenados são excluídos. Excluir a conta não cancela sua assinatura: cancele-a pela App Store ou pelo Google Play.</li>
+            <li>Você pode parar de compartilhar a sua localização a qualquer momento em Meu Círculo Familiar, desligando o interruptor "Compartilhar minha localização".</li>
             <li>Você pode revogar a qualquer momento o acesso do app ao seu Google Agenda em <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
           </ul>
 
@@ -539,7 +549,7 @@
   <div class="footer-brand">MB Apps S.A.S.</div>
   <div class="footer-right">
     <div class="footer-copy">© 2026 MB Apps S.A.S. — NIT 902052164-4</div>
-    <div class="footer-version">Sitio web corporativo MB Apps S.A.S. · v2.7 · 13/11/2026 08:05 (hora Colombia)</div>
+    <div class="footer-version">Sitio web corporativo MB Apps S.A.S. · v2.8 · 13/12/2026 15:10 (hora Colombia)</div>
   </div>
 </footer>
 
